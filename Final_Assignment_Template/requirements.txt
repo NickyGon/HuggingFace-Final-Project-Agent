@@ -16,7 +16,11 @@ bs4
 lxml
 chess
 yt_dlp
+yt-dlp
 youtube_transcript_api
 pandas
 wikipedia-api
 markdownify
+qwen-vl-utils
+huggingface_hub[hf_xet]
+hf_xet
